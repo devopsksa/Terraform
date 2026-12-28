@@ -12,6 +12,7 @@ den passenden Skill automatisch laden, ohne nachzufragen:
 | Video aus Code, Erklärvideo, Titelkarten, Slideshow | `hyperframes` (+ `hyperframes-cli`, `hyperframes-registry`, `media-use`, `slideshow`) |
 | Kurzes animiertes Hochformat-Video (Cartoon in 3D-Welt) | `cartoon-3d-short` |
 | LLM-Gateway, Provider, Routing, kostenlose LLM-APIs | `omni-*` / `cli-*` (OmniRoute) |
+| Nach jedem YouTube-Upload (Video oder Short): ersten Kommentar posten | `youtube-first-comment` |
 | Neuen Skill installieren | vorher `skill-inspector` (NVIDIA SkillSpector) laufen lassen |
 
 ## OmniRoute (immer aktiv)
